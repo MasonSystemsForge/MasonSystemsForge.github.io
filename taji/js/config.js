@@ -20,7 +20,7 @@ window.TAJI_DECK = {
 
     { id: "fortune", number: "I",   name: "THE FORTUNE",        song: "Million Dollar Baby",
       line: "Every coin comes back.",    ink: "#5a3d0c", still: "img/fortune.jpg", focus: "55% 50%",
-      youtubeId: "", drops: "2027-01-02" },
+      youtubeId: "0KP8Ntlyvww", drops: "2026-12-17" },
 
     { id: "code",    number: "II",  name: "THE CODE",           song: "Get Ya Self a Gun",
       line: "Six rules. Six rounds.",    ink: "#1e2836", still: "img/code.jpg", focus: "60% 30%",
