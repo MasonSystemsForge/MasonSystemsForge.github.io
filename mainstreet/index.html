@@ -1,0 +1,222 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Main Street Motion — Video ads for local businesses, ready in days</title>
+<meta name="description" content="Scroll-stopping video ads for local businesses. Every shape for Facebook, Instagram, TikTok and YouTube. From $297, delivered in days.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Anton&family=Inter+Tight:wght@400;500;600;700&display=swap" rel="stylesheet">
+<style>
+  :root{--black:#111110;--ink:#1b1b19;--paper:#f4f1ea;--yellow:#ffd23f;--red:#ee4b2b;--line:#d9d3c5;--muted:#6b665c}
+  *{box-sizing:border-box;margin:0;padding:0}
+  html{scroll-behavior:smooth}
+  body{background:var(--paper);color:var(--ink);font:400 17px/1.6 "Inter Tight",system-ui,sans-serif;-webkit-font-smoothing:antialiased}
+  a{color:inherit}
+  .wrap{max-width:1140px;margin:0 auto;padding:0 26px}
+  .display{font-family:Anton,Impact,sans-serif;text-transform:uppercase;letter-spacing:.01em;line-height:.95}
+
+  /* top strip */
+  .strip{background:var(--yellow);color:var(--black);font:600 13px "Inter Tight";letter-spacing:.12em;text-transform:uppercase;overflow:hidden;white-space:nowrap}
+  .strip span{display:inline-block;padding:9px 0;animation:roll 28s linear infinite}
+  @keyframes roll{from{transform:translateX(0)}to{transform:translateX(-50%)}}
+  header .bar{display:flex;align-items:center;justify-content:space-between;padding:20px 0}
+  .logo{display:flex;align-items:center;gap:10px;text-decoration:none}
+  .logo i{width:34px;height:22px;border:3px solid var(--black);border-radius:4px;position:relative;display:block}
+  .logo i::after{content:"";position:absolute;left:9px;top:3px;border-left:9px solid var(--red);border-top:5px solid transparent;border-bottom:5px solid transparent}
+  .logo b{font:400 24px Anton,sans-serif;text-transform:uppercase;letter-spacing:.02em}
+  header nav a{text-decoration:none;font-weight:600;font-size:15px;margin-left:24px}
+  header nav a.cta{background:var(--black);color:var(--paper);padding:10px 16px;border-radius:6px}
+
+  /* hero */
+  .hero{padding:40px 0 70px}
+  .hero-grid{display:grid;grid-template-columns:1.1fr .9fr;gap:44px;align-items:center}
+  .hero h1{font-size:clamp(52px,8vw,108px);line-height:1.04}
+  .hero h1 em{font-style:normal;background:var(--yellow);padding:.02em .12em 0;display:inline-block;margin:.06em 0;box-decoration-break:clone;-webkit-box-decoration-break:clone}
+  .hero p{font-size:20px;max-width:44ch;margin:22px 0 30px;color:#3a3833}
+  .btn{display:inline-block;font:700 16px "Inter Tight";text-decoration:none;padding:16px 24px;border-radius:8px;border:3px solid var(--black);transition:transform .12s,box-shadow .12s}
+  .btn.go{background:var(--red);color:#fff;box-shadow:5px 5px 0 var(--black)}
+  .btn.go:hover{transform:translate(-2px,-2px);box-shadow:7px 7px 0 var(--black)}
+  .btn.plain{background:transparent}
+  .ctas{display:flex;gap:14px;flex-wrap:wrap}
+  .phones{position:relative;height:520px}
+  .phone{position:absolute;width:232px;aspect-ratio:9/19;border:9px solid var(--black);border-radius:32px;background:#2a2926;overflow:hidden;box-shadow:12px 14px 0 rgba(17,17,16,.16)}
+  .phone video{width:100%;height:100%;object-fit:cover;display:block}
+  .phone .lbl{position:absolute;inset:auto 0 0 0;padding:12px;background:linear-gradient(transparent,rgba(0,0,0,.75));color:#fff;font:600 12px "Inter Tight";letter-spacing:.06em;text-transform:uppercase}
+  .phone .soon{position:absolute;inset:0;display:grid;place-items:center;color:#8a857a;font:400 22px Anton,sans-serif;text-transform:uppercase;text-align:center;padding:20px}
+  .p1{left:4%;top:20px;transform:rotate(-5deg)}
+  .p2{right:2%;top:70px;transform:rotate(4deg);background:#3a2f22}
+
+  section{padding:90px 0}
+  h2{font:400 clamp(40px,5.4vw,68px)/.95 Anton,sans-serif;text-transform:uppercase}
+  .lede{color:var(--muted);font-size:18.5px;max-width:58ch;margin-top:14px}
+
+  /* niches */
+  .niches{display:flex;flex-wrap:wrap;gap:10px;margin-top:34px}
+  .niches span{border:2px solid var(--black);border-radius:999px;padding:8px 16px;font-weight:600;font-size:15px;background:#fff}
+  .niches span:nth-child(3n){background:var(--yellow)}
+
+  /* compare */
+  .dark{background:var(--black);color:var(--paper)}
+  .dark .lede{color:#b9b3a6}
+  .compare{display:grid;grid-template-columns:1fr 1fr;gap:0;margin-top:44px;border:2px solid #3b3a35;border-radius:10px;overflow:hidden}
+  .compare>div{padding:30px}
+  .compare>div:first-child{border-right:2px solid #3b3a35}
+  .compare h3{font:400 30px Anton,sans-serif;text-transform:uppercase}
+  .compare .big{font:400 54px Anton,sans-serif;margin:10px 0}
+  .compare .us .big{color:var(--yellow)}
+  .compare ul{list-style:none;color:#cfc9bc}
+  .compare li{padding:6px 0}
+
+  /* packages */
+  .pkgs{display:grid;grid-template-columns:repeat(3,1fr);gap:20px;margin-top:44px}
+  .pkg{background:#fff;border:3px solid var(--black);border-radius:12px;padding:30px 26px;display:flex;flex-direction:column}
+  .pkg.hot{background:var(--yellow);box-shadow:8px 8px 0 var(--black)}
+  .pkg h3{font:400 34px Anton,sans-serif;text-transform:uppercase}
+  .pkg .price{font:400 56px Anton,sans-serif;margin:10px 0 2px}
+  .pkg .price small{font:600 16px "Inter Tight"}
+  .pkg ul{list-style:none;margin:18px 0 26px;flex:1}
+  .pkg li{padding:8px 0;border-bottom:2px dotted rgba(17,17,16,.2);font-weight:500}
+  .pkg li::before{content:"▶ ";color:var(--red);font-size:12px}
+  .pkg .btn{text-align:center}
+
+  /* steps */
+  .steps{counter-reset:s;display:grid;grid-template-columns:repeat(4,1fr);gap:18px;margin-top:40px}
+  .step{border-top:4px solid var(--black);padding-top:16px}
+  .step::before{counter-increment:s;content:"0" counter(s);font:400 40px Anton,sans-serif;color:var(--red)}
+  .step h3{font-weight:700;font-size:18px;margin:6px 0}
+  .step p{color:var(--muted);font-size:15.5px}
+
+  details{border-bottom:2px solid var(--line);padding:18px 0}
+  summary{cursor:pointer;font-weight:700;font-size:19px;list-style:none}
+  summary::-webkit-details-marker{display:none}
+  summary::after{content:"+";float:right;font:400 26px Anton,sans-serif;color:var(--red)}
+  details[open] summary::after{content:"–"}
+  details p{color:var(--muted);margin-top:8px;max-width:70ch}
+
+  footer{background:var(--black);color:#b9b3a6;padding:46px 0;font-size:14.5px}
+  footer .row{display:flex;justify-content:space-between;flex-wrap:wrap;gap:20px}
+  footer b{font:400 22px Anton,sans-serif;text-transform:uppercase;color:var(--paper)}
+  footer a{color:var(--yellow)}
+
+  @media (max-width:880px){
+    .hero-grid,.compare{grid-template-columns:1fr}
+    .compare>div:first-child{border-right:0;border-bottom:2px solid #3b3a35}
+    .phones{height:440px}
+    .phone{width:190px}
+    .pkgs{grid-template-columns:1fr}
+    .steps{grid-template-columns:1fr 1fr}
+    header nav a:not(.cta){display:none}
+    section{padding:70px 0}
+  }
+</style>
+</head>
+<body>
+<div class="strip"><span>Restaurants · Barbers · Salons · Auto shops · Gyms · Med spas · Dentists · Realtors · Roofers · HVAC · Plumbers · Lawyers · Churches · Food trucks · Restaurants · Barbers · Salons · Auto shops · Gyms · Med spas · Dentists · Realtors · Roofers · HVAC · Plumbers · Lawyers · Churches · Food trucks ·&nbsp;</span></div>
+<header>
+  <div class="wrap bar">
+    <a class="logo" href="#top"><i></i><b>Main Street Motion</b></a>
+    <nav><a href="#work">Work</a><a href="#packages">Pricing</a><a href="#how">How it works</a><a class="cta" href="#packages">Get your ad</a></nav>
+  </div>
+</header>
+
+<div class="hero" id="top">
+  <div class="wrap hero-grid">
+    <div>
+      <h1 class="display">Your business. <em>Big-brand</em> video ads.</h1>
+      <p>Commercial-grade video ads made for your business and sized for every feed. No film crew, no shoot day, no agency invoice. Ready in days.</p>
+      <div class="ctas"><a class="btn go" href="#packages">See pricing</a><a class="btn plain" href="#work">Watch samples</a></div>
+    </div>
+    <div class="phones" id="work">
+      <!-- DEMO: approved niche sample ads (9:16, muted loops) -->
+      <div class="phone p1"><video autoplay muted loop playsinline src=""></video><div class="soon">Barbershop sample</div><div class="lbl">Sample · Barbershop</div></div>
+      <div class="phone p2"><video autoplay muted loop playsinline src=""></video><div class="soon">Restaurant sample</div><div class="lbl">Sample · Restaurant</div></div>
+    </div>
+  </div>
+</div>
+
+<section style="padding-top:20px">
+  <div class="wrap">
+    <h2>Made for your street</h2>
+    <p class="lede">Every email we send comes with a sample ad made for businesses like yours. Don't see your kind of business? We'll make one.</p>
+    <div class="niches">
+      <span>Restaurants</span><span>Barbers</span><span>Salons</span><span>Auto repair</span><span>Detailing</span><span>Gyms</span><span>Med spas</span><span>Dentists</span><span>Realtors</span><span>Roofers</span><span>HVAC</span><span>Plumbers</span><span>Lawyers</span><span>Churches</span><span>Food trucks</span>
+    </div>
+  </div>
+</section>
+
+<section class="dark">
+  <div class="wrap">
+    <h2>Agency look. Main Street price.</h2>
+    <p class="lede">A simple local commercial from a production company usually runs thousands of dollars before you spend a cent on ads.</p>
+    <div class="compare">
+      <div><h3>Typical agency</h3><div class="big">$1,500+</div><ul><li>Shoot day and crew to schedule</li><li>Weeks of back-and-forth</li><li>One shape — extra for every cutdown</li></ul></div>
+      <div class="us"><h3>Main Street Motion</h3><div class="big">From $297</div><ul><li>Nothing to schedule — send your logo and offer</li><li>Delivered in days</li><li>Every shape included: TikTok/Reels, feed, YouTube</li></ul></div>
+    </div>
+  </div>
+</section>
+
+<section id="packages">
+  <div class="wrap">
+    <h2>Pick your package</h2>
+    <p class="lede">Every package includes vertical (9:16), square (1:1) and widescreen (16:9) versions, and one round of changes.</p>
+    <div class="pkgs">
+      <div class="pkg">
+        <h3>Spot</h3>
+        <div class="price">$297</div>
+        <ul><li>One 15-second ad</li><li>All three shapes</li><li>Your logo, offer and call to action</li><li>Delivered in 5 days</li></ul>
+        <!-- STRIPE: Spot payment link -->
+        <a class="btn plain" href="https://buy.stripe.com/fZu4gAguTf4RgW87iegjC05" data-stripe="spot">Get the Spot</a>
+      </div>
+      <div class="pkg hot">
+        <h3>Campaign</h3>
+        <div class="price">$597</div>
+        <ul><li>One 30-second ad</li><li>Plus two 15-second cutdowns</li><li>Professional voiceover</li><li>All three shapes</li><li>Delivered in 5 days</li></ul>
+        <!-- STRIPE: Campaign payment link -->
+        <a class="btn go" href="https://buy.stripe.com/28E28sceDaOB7lyfOKgjC06" data-stripe="campaign">Get the Campaign</a>
+      </div>
+      <div class="pkg">
+        <h3>Monthly</h3>
+        <div class="price">$997<small>/month</small></div>
+        <ul><li>Four fresh ads every month</li><li>Holidays, specials, new menus</li><li>All three shapes</li><li>Cancel anytime</li></ul>
+        <!-- STRIPE: Monthly subscription link -->
+        <a class="btn plain" href="https://buy.stripe.com/5kQ28sfqP2i5fS49qmgjC07" data-stripe="monthly">Start Monthly</a>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section id="how" style="background:#fff">
+  <div class="wrap">
+    <h2>How it works</h2>
+    <div class="steps">
+      <div class="step"><h3>Pick &amp; pay</h3><p>Choose a package and check out securely.</p></div>
+      <div class="step"><h3>Tell us the offer</h3><p>A short form: your logo, photos if you have them, and what you want customers to do.</p></div>
+      <div class="step"><h3>We make it</h3><p>Built for your business, checked by two people before you see it.</p></div>
+      <div class="step"><h3>Post it</h3><p>Download every shape and run it anywhere. One round of changes included.</p></div>
+    </div>
+  </div>
+</section>
+
+<section>
+  <div class="wrap">
+    <h2>Questions</h2>
+    <details><summary>Do I need to film anything?</summary><p>No. Send your logo, your offer and any photos you like. We build the ad from there.</p></details>
+    <details><summary>Where can I run the ads?</summary><p>Facebook, Instagram, TikTok, YouTube, your website and your shop's screens. Your delivery comes with a one-page guide to posting each shape and any settings each platform asks for.</p></details>
+    <details><summary>Does this include ad spend?</summary><p>No. You keep full control of your ad budget. We make the ads; you choose how much to spend running them.</p></details>
+    <details><summary>Can you use my real shop and team?</summary><p>Yes. Send photos of your storefront, team or products and we'll build them in.</p></details>
+  </div>
+</section>
+
+<footer>
+  <div class="wrap row">
+    <div><b>Main Street Motion</b><br>Video ads for local businesses.</div>
+    <div><!-- CONTACT: email once the domain exists --><!-- ADDRESS: business postal address --></div>
+  </div>
+</footer>
+<script>
+  document.querySelectorAll('.phone').forEach(p=>{const v=p.querySelector('video'); if(v && v.getAttribute('src')){p.querySelector('.soon').remove();} else if(v){v.remove();}});
+</script>
+</body>
+</html>
