@@ -1,4 +1,4 @@
 User-agent: *
 Allow: /
 
-Sitemap: https://masonsystemsforge.github.io/sitemap.xml
+Sitemap: https://highhorsestudios.github.io/sitemap.xml

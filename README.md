@@ -1,6 +1,6 @@
 # Taji Blackburn — Official Portfolio
 
-The source for [masonsystemsforge.github.io](https://masonsystemsforge.github.io/), the public professional website for **Taji Blackburn / MasonSystemsForge**.
+The source for [highhorsestudios.github.io](https://highhorsestudios.github.io/), the public professional website for **Taji Blackburn / High Horse Studios**.
 
 ## Purpose
 
@@ -30,8 +30,8 @@ The initial release intentionally uses a lightweight, dependency-free architectu
 
 ## Links
 
-- [Live portfolio](https://masonsystemsforge.github.io/)
-- [GitHub profile](https://github.com/MasonSystemsForge)
+- [Live portfolio](https://highhorsestudios.github.io/)
+- [GitHub profile](https://github.com/highhorsestudios)
 - [Fiverr profile](https://www.fiverr.com/tajisobroke)
 - [Music and updates on X](https://x.com/Mad_World_Tony)
 
@@ -39,4 +39,4 @@ The initial release intentionally uses a lightweight, dependency-free architectu
 
 No API keys, private client data, proprietary systems, recovery information, or unverified performance claims belong in this repository.
 
-© 2026 Taji Blackburn / MasonSystemsForge
+© 2026 Taji Blackburn / High Horse Studios
