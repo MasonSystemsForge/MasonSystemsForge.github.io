@@ -1,0 +1,118 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+  <title>The Taji Deck</title>
+  <meta name="description" content="TAJI. Seven films, one deck of cards, a new card every two weeks.">
+  <meta name="theme-color" content="#070606">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Bodoni+Moda:ital,opsz,wght@0,6..96,400..700;1,6..96,400..700&family=Inter+Tight:wght@300;400;500&family=IBM+Plex+Mono:wght@400;500&family=Special+Elite&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="css/deck.css">
+</head>
+<body>
+  <header class="bar" id="bar">
+    <a class="mark" href="index.html">Taji</a>
+    <nav>
+      <a href="#deck" class="hide-sm">The deck</a>
+      
+      <a href="services.html">Work with us</a>
+    </nav>
+  </header>
+
+  <main>
+    <section class="hero letterbox" aria-label="Taji">
+      <div class="reel" id="reel"></div>
+      <div class="shade"></div>
+      <div class="hero-copy">
+        <div>
+          <h1><span class="the">Volume one · seven films</span>The Taji <em>Deck</em></h1>
+          <p class="lede">Seven songs, seven worlds. Each one is a card, dealt every two weeks until the deck is full.</p>
+        </div>
+        <div class="now" aria-live="polite">
+          <div class="mono" id="nowLabel">On screen</div>
+          <div class="t" id="nowTitle"></div>
+          <div class="s" id="nowSong"></div>
+          <div class="ticks" id="ticks"></div>
+        </div>
+      </div>
+      <a class="scroll-cue mono" href="#deck">Draw ↓</a>
+    </section>
+
+    <section class="sec table" id="deck" aria-label="The deck">
+      <div class="lamp"></div>
+      <div class="sec-head rv">
+        <div><span class="mono">01 — The hand</span><h2>Draw a <em>card.</em></h2></div>
+        <div class="meta mono" id="deckMeta"></div>
+      </div>
+      <div class="spread" id="spread"></div>
+      <p class="spread-note mono">Face up plays. Face down hasn't dropped yet.</p>
+    </section>
+
+    <section class="feature" id="feature" aria-label="Now showing"></section>
+
+    <section class="sec" aria-label="Release schedule">
+      <div class="sec-head rv">
+        <div><span class="mono">02 — The schedule</span><h2>Every two <em>weeks.</em></h2></div>
+        <div class="meta mono">7 cards · one every two weeks</div>
+      </div>
+      <div class="sched rv" id="sched"></div>
+    </section>
+
+    <section class="sec codes" id="codes" aria-label="Hidden cards" style="display:none">
+      <div class="codes-grid">
+        <div class="codes-copy rv">
+          <span class="mono" style="color:var(--dim)">03 — The codes</span>
+          <h2 style="font-family:var(--display);font-weight:400;font-size:clamp(40px,5.4vw,84px);line-height:.95;margin:8px 0 26px">Watch <em>closely.</em></h2>
+          <p>Every film hides a word in plain sight: on a sign, a train, a card on the table. Write it on the slip and the deck gives up a card nobody else has drawn.</p>
+          <form class="slip" id="codeForm" autocomplete="off">
+            <label for="codeInput">What did you find?</label>
+            <div class="row">
+              <input id="codeInput" name="code" maxlength="32" placeholder="· · · · · ·" spellcheck="false" autocapitalize="characters">
+              <button type="submit">Offer</button>
+            </div>
+            <p class="msg" id="codeMsg" role="status" aria-live="polite"></p>
+          </form>
+        </div>
+        <div class="spread small" id="hiddenSpread"></div>
+      </div>
+    </section>
+
+    <section class="invite" aria-label="Work with us">
+      <img src="img/plaque.jpg" alt="" loading="lazy">
+      <div class="ic rv">
+        <span class="mono" style="color:#cfc6b3">For artists</span>
+        <h2>Your song could be <em>the next card.</em></h2>
+        <p>We make the films in this deck. Same process, your song: a world built for it, your face held in every shot, finished like a release.</p>
+        <a class="btn solid" href="services.html">Work with us</a>
+      </div>
+    </section>
+  </main>
+
+  <footer class="foot">
+    <span class="mark">TAJI</span>
+    <span class="mono" id="foot">© <span id="year"></span> · The Taji Deck</span>
+  </footer>
+
+  <dialog class="viewer" id="viewer" aria-label="Card viewer">
+    <button class="v-close" id="vClose" type="button">Close ✕</button>
+    <div class="viewer-grid">
+      <div class="v-card" id="vCard"></div>
+      <div>
+        <div class="v-media" id="vMedia"></div>
+        <div class="v-meta">
+          <div><span class="mono" id="vNum" style="color:var(--dim)"></span><h3 id="vName"></h3><span class="song" id="vSong"></span></div>
+          <div class="v-actions" id="vActions"></div>
+        </div>
+      </div>
+    </div>
+  </dialog>
+
+  <div class="toast" id="toast" role="status" aria-live="polite"></div>
+
+  <script src="js/config.js"></script>
+  <script src="js/cards.js"></script>
+  <script src="js/deck.js"></script>
+</body>
+</html>
