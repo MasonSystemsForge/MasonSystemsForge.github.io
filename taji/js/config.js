@@ -15,7 +15,7 @@ window.TAJI_DECK = {
      focus: which part of the frame stays in the tall card crop ("x% y%"). */
   cards: [
     { id: "deal",    number: "0",   name: "THE DEAL",           song: "Channel Trailer",
-      line: "Welcome to the world.",     ink: "#2a2117", still: "img/deal.jpg", focus: "30% 60%",
+      line: "Welcome to the world.",     ink: "#2a2117", still: "img/deal.jpg", focus: "45% 50%",
       youtubeId: "jvJE4rMclng", drops: "2026-12-15" },
 
     { id: "fortune", number: "I",   name: "THE FORTUNE",        song: "Million Dollar Baby",
